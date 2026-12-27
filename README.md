@@ -1,1 +1,4 @@
-Hello, GitHub!
+My first GitHub project.
+
+Version 2.
+
